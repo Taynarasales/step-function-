@@ -76,14 +76,7 @@ Exemplos:
 
 Esse laboratório foi importante para entender como o AWS Step Functions pode ser utilizado para automatizar processos e integrar diferentes etapas de uma aplicação.
 
-Além da parte prática, também foi uma oportunidade para praticar a documentação técnica utilizando GitHub e Markdown.
-
----
-
-## Referências
-
-- https://docs.aws.amazon.com/step-functions/
-- https://aws.amazon.com/step-functions/
+Além da parte prática, também foi uma oportunidade para praticar a documentação técnica utilizando GitHub;
 
 
 
